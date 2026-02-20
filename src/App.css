@@ -1,0 +1,128 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.card-del{
+  position:absolute;
+  top:8px; right:8px;
+  width:28px; height:28px;
+  border:none; border-radius:9999px;
+  background: rgba(0,0,0,.06);
+  font-size:18px; line-height:28px;
+  cursor:pointer;
+}
+.card-del:hover{ background: rgba(0,0,0,.12); }
+
+
+/* === 카드 기본 === */
+.card {
+  position: relative;
+  display: grid;
+  gap: 10px;
+  border: 1px solid #eee;
+  border-radius: 16px;
+  padding: 14px;
+  background: #fff;
+  box-shadow: 0 4px 16px rgba(0,0,0,.04);
+  transition: transform .12s ease, box-shadow .12s ease, border-color .12s ease;
+}
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(0,0,0,.08);
+  border-color: #e9d7ff;
+}
+.card .brand {
+  font-size: 12px;
+  color: #888;
+  letter-spacing: .2px;
+}
+.card .title {
+  font-weight: 800;
+  font-size: 15px;
+  line-height: 1.25;
+}
+
+/* 삭제 버튼 */
+.card-del {
+  position: absolute;
+  top: 8px; right: 8px;
+  width: 28px; height: 28px;
+  border: none; border-radius: 999px;
+  background: #fee2e2;
+  color: #b91c1c;
+  font-weight: 700;
+  cursor: pointer;
+}
+.card-del:hover { background:#fecaca; }
+
+/* 썸네일/스와치 */
+.card-thumb { width: 100%; border-radius: 12px; background:#f8f8f8; }
+.swatch-dot {
+  width: 18px; height: 18px; border-radius: 6px;
+  border: 1px solid #ddd; flex: none;
+}
+
+/* 보조 정보 줄 */
+.meta-row {
+  display:flex; align-items:center; gap:8px;
+  color:#666; font-size:12px;
+}
+
+/* 칩 */
+.chips { display:flex; gap:6px; flex-wrap:wrap; }
+.chip {
+  display:inline-flex; align-items:center; gap:6px;
+  border:1px solid #eee; padding:4px 8px; border-radius:999px;
+  background:#fafafa; font-size:12px; color:#444;
+}
+.chip.-shade { background:#fff7ed; border-color:#fed7aa; }
+.chip.-ing   { background:#f6f3ff; border-color:#e9d5ff; }
+
+/* 최근 기록(스킨케어 로그) */
+.recent-card {
+  border:1px solid #f0e9ff; border-radius:16px; padding:14px;
+  background:#ffffff; box-shadow:0 4px 16px rgba(0,0,0,.04);
+}
+.recent-header strong { font-weight:800; }
+.recent-footer { color:#777; font-size:12px; margin-top:6px; }
+.icon-btn { background:#f8f7ff; border:1px solid #ece7ff; border-radius:10px; }
+.icon-btn:hover { background:#efe9ff; }
